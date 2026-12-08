@@ -1,0 +1,20 @@
+☀️ 모닝 경제 브리핑 | 2026-12-08
+(가상 데이터 · 실제 보도가 아닙니다)
+
+🇰🇷 국내 경제
+1. 가상 예시: 국내 물가 지표 발표
+   국내 예시 | 12/08 07:00
+   https://example.com/domestic/inflation
+2. 가상 예시: 원·달러 환율 변동
+   국내 예시 | 12/08 06:00
+   https://example.com/domestic/exchange
+
+🌍 해외 경제 이슈
+1. 가상 예시: 해외 중앙은행 기준금리 동결
+   원제: Example: Global central bank holds rates
+   Global example | 12/08 05:00
+   https://example.com/global/rates
+2. 가상 예시: 공급 우려에 국제유가 상승
+   원제: Example: Oil prices rise on supply concerns
+   Global example | 12/08 04:00
+   https://example.com/global/oil

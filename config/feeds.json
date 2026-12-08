@@ -1,0 +1,9 @@
+[
+  {"name":"연합뉴스","section":"domestic","url":"https://www.yna.co.kr/rss/economy.xml"},
+  {"name":"한국경제","section":"domestic","url":"https://www.hankyung.com/feed/economy"},
+  {"name":"한국경제 증권","section":"domestic","url":"https://www.hankyung.com/feed/finance"},
+  {"name":"BBC Business","section":"global","url":"https://feeds.bbci.co.uk/news/business/rss.xml"},
+  {"name":"Fox Business Markets","section":"global","url":"https://moxie.foxbusiness.com/google-publisher/markets.xml"},
+  {"name":"Federal Reserve","section":"global","url":"https://www.federalreserve.gov/feeds/press_monetary.xml"},
+  {"name":"ECB","section":"global","url":"https://www.ecb.europa.eu/rss/press.html"}
+]
